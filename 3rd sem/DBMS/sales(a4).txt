@@ -1,0 +1,20 @@
+create table sales(
+sno varchar2(10)primary key,
+sname varchar2(20)not null,
+m_id varchar2(10)references sales(sno) on delete cascade,
+join_date date not null,
+birth_date date not null,
+salary number(10,2)not null check(salary>0),
+sales_amt number(10,2)not null check(sales_amt>0),
+commission number(10,2)default 0 not null,
+check(trunc(months_between(join_date,birth_date)/12)>=18));
+
+insert into sales(sno,sname,m_id,join_date,birth_date,salary,sales_amt,commission)
+values('&sno','&sname','&m_id','&join_date','&birth_date',&salary,&sales_amt,&commission);
+
+
+select * from sales where salary>(select avg(salary) from sales);
+
+select s.sno,s.sname,s.salary,manager.salary as" manager salary",manager.sname as "manager name",s.commission as "commission" from sales s join sales manager on s.m_id=manager.sno where (s.salary+s.commission)>manager.salary;
+
+select * from sales where months_between(sysdate,join_date)>=120;

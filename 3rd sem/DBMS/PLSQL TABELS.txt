@@ -1,0 +1,35 @@
+create table bank(
+acno  varchar2(10)primary key,
+acname  varchar2(10)not null,
+actype  varchar2(10)not null,
+balance  number(10,2)not null,
+constraint b_key check(balance>500));
+
+insert into bank(acno,acname,actype,balance)values('&acno','&acname','&actype',&balance);
+
+
+create table stock(
+pno varchar2(10)primary key,
+pname varchar2(20)not null,
+qty_avail number(10,2)not null
+check(qty_avail>0));
+
+insert into stock(pno,pname,qty_avail)values('&pno','&pname',&qty_avail);
+
+
+create table book(
+bcode char(1)not  null,
+author varchar2(20)not null,
+title varchar2(20)not null,
+category varchar2(20)not null,
+price number(10,2)not null,
+primary key(bcode,category));
+
+insert into book(bcode,author,title,category,price)values('&bcode','&author','&title','&category',&price);
+
+create table emp(
+empno varchar2(10)primary key,
+empname varchar2(10)not null,
+basic number(10,2)not null);
+
+insert into emp(empno,empname,basic)values('&empno','&empname',&basic);

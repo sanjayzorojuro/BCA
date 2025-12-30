@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\c# programs\\quiz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5DA558E7-257E-4668-B0CB-4A42F408322E}|quiz\\quiz.vbproj|c:\\c# programs\\quiz\\quiz\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5DA558E7-257E-4668-B0CB-4A42F408322E}|quiz\\quiz.vbproj|solutionrelative:quiz\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DA558E7-257E-4668-B0CB-4A42F408322E}|quiz\\quiz.vbproj|c:\\c# programs\\quiz\\quiz\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5DA558E7-257E-4668-B0CB-4A42F408322E}|quiz\\quiz.vbproj|solutionrelative:quiz\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DA558E7-257E-4668-B0CB-4A42F408322E}|quiz\\quiz.vbproj|c:\\c# programs\\quiz\\quiz\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5DA558E7-257E-4668-B0CB-4A42F408322E}|quiz\\quiz.vbproj|solutionrelative:quiz\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\c# programs\\quiz\\quiz\\Form1.vb",
+              "RelativeDocumentMoniker": "quiz\\Form1.vb",
+              "ToolTip": "C:\\c# programs\\quiz\\quiz\\Form1.vb",
+              "RelativeToolTip": "quiz\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-06T13:02:45.337Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\c# programs\\quiz\\quiz\\Class1.vb",
+              "RelativeDocumentMoniker": "quiz\\Class1.vb",
+              "ToolTip": "C:\\c# programs\\quiz\\quiz\\Class1.vb",
+              "RelativeToolTip": "quiz\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-06T13:03:17.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\c# programs\\quiz\\quiz\\Form1.vb",
+              "RelativeDocumentMoniker": "quiz\\Form1.vb",
+              "ToolTip": "C:\\c# programs\\quiz\\quiz\\Form1.vb [Design]",
+              "RelativeToolTip": "quiz\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-06T12:55:51.14Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

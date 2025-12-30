@@ -1,0 +1,16 @@
+C:\c# programs\factorial\factorial\bin\Debug\net8.0-windows\factorial.exe
+C:\c# programs\factorial\factorial\bin\Debug\net8.0-windows\factorial.deps.json
+C:\c# programs\factorial\factorial\bin\Debug\net8.0-windows\factorial.runtimeconfig.json
+C:\c# programs\factorial\factorial\bin\Debug\net8.0-windows\factorial.dll
+C:\c# programs\factorial\factorial\bin\Debug\net8.0-windows\factorial.pdb
+C:\c# programs\factorial\factorial\obj\Debug\net8.0-windows\factorial.Form1.resources
+C:\c# programs\factorial\factorial\obj\Debug\net8.0-windows\factorial.vbproj.GenerateResource.cache
+C:\c# programs\factorial\factorial\obj\Debug\net8.0-windows\factorial.GeneratedMSBuildEditorConfig.editorconfig
+C:\c# programs\factorial\factorial\obj\Debug\net8.0-windows\factorial.AssemblyInfoInputs.cache
+C:\c# programs\factorial\factorial\obj\Debug\net8.0-windows\factorial.AssemblyInfo.vb
+C:\c# programs\factorial\factorial\obj\Debug\net8.0-windows\factorial.vbproj.CoreCompileInputs.cache
+C:\c# programs\factorial\factorial\obj\Debug\net8.0-windows\factorial.dll
+C:\c# programs\factorial\factorial\obj\Debug\net8.0-windows\refint\factorial.dll
+C:\c# programs\factorial\factorial\obj\Debug\net8.0-windows\factorial.pdb
+C:\c# programs\factorial\factorial\obj\Debug\net8.0-windows\factorial.genruntimeconfig.cache
+C:\c# programs\factorial\factorial\obj\Debug\net8.0-windows\ref\factorial.dll

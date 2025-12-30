@@ -1,0 +1,16 @@
+C:\c# programs\quiz\quiz\bin\Debug\net8.0-windows\quiz.exe
+C:\c# programs\quiz\quiz\bin\Debug\net8.0-windows\quiz.deps.json
+C:\c# programs\quiz\quiz\bin\Debug\net8.0-windows\quiz.runtimeconfig.json
+C:\c# programs\quiz\quiz\bin\Debug\net8.0-windows\quiz.dll
+C:\c# programs\quiz\quiz\bin\Debug\net8.0-windows\quiz.pdb
+C:\c# programs\quiz\quiz\obj\Debug\net8.0-windows\quiz.Form1.resources
+C:\c# programs\quiz\quiz\obj\Debug\net8.0-windows\quiz.vbproj.GenerateResource.cache
+C:\c# programs\quiz\quiz\obj\Debug\net8.0-windows\quiz.GeneratedMSBuildEditorConfig.editorconfig
+C:\c# programs\quiz\quiz\obj\Debug\net8.0-windows\quiz.AssemblyInfoInputs.cache
+C:\c# programs\quiz\quiz\obj\Debug\net8.0-windows\quiz.AssemblyInfo.vb
+C:\c# programs\quiz\quiz\obj\Debug\net8.0-windows\quiz.vbproj.CoreCompileInputs.cache
+C:\c# programs\quiz\quiz\obj\Debug\net8.0-windows\quiz.dll
+C:\c# programs\quiz\quiz\obj\Debug\net8.0-windows\refint\quiz.dll
+C:\c# programs\quiz\quiz\obj\Debug\net8.0-windows\quiz.pdb
+C:\c# programs\quiz\quiz\obj\Debug\net8.0-windows\quiz.genruntimeconfig.cache
+C:\c# programs\quiz\quiz\obj\Debug\net8.0-windows\ref\quiz.dll

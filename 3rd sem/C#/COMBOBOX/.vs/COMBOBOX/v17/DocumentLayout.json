@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C# PROGRAME\\COMBOBOX\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D1F03FE-370D-4C76-B781-CE4248C9B9F0}|COMBOBOX\\COMBOBOX.vbproj|c:\\c# programe\\combobox\\combobox\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{3D1F03FE-370D-4C76-B781-CE4248C9B9F0}|COMBOBOX\\COMBOBOX.vbproj|solutionrelative:combobox\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D1F03FE-370D-4C76-B781-CE4248C9B9F0}|COMBOBOX\\COMBOBOX.vbproj|c:\\c# programe\\combobox\\combobox\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{3D1F03FE-370D-4C76-B781-CE4248C9B9F0}|COMBOBOX\\COMBOBOX.vbproj|solutionrelative:combobox\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\C# PROGRAME\\COMBOBOX\\COMBOBOX\\Form1.vb",
+              "RelativeDocumentMoniker": "COMBOBOX\\Form1.vb",
+              "ToolTip": "C:\\C# PROGRAME\\COMBOBOX\\COMBOBOX\\Form1.vb",
+              "RelativeToolTip": "COMBOBOX\\Form1.vb",
+              "ViewState": "AgIAABoAAAAAAAAAAAA9wAUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-07T03:36:04.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\C# PROGRAME\\COMBOBOX\\COMBOBOX\\Form1.vb",
+              "RelativeDocumentMoniker": "COMBOBOX\\Form1.vb",
+              "ToolTip": "C:\\C# PROGRAME\\COMBOBOX\\COMBOBOX\\Form1.vb [Design]",
+              "RelativeToolTip": "COMBOBOX\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-07T03:35:51.577Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

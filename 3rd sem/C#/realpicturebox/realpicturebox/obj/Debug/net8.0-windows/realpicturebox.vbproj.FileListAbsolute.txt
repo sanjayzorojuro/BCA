@@ -1,0 +1,17 @@
+C:\C#\realpicturebox\realpicturebox\obj\Debug\net8.0-windows\realpicturebox.Form1.resources
+C:\C#\realpicturebox\realpicturebox\obj\Debug\net8.0-windows\realpicturebox.vbproj.GenerateResource.cache
+C:\C#\realpicturebox\realpicturebox\obj\Debug\net8.0-windows\realpicturebox.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#\realpicturebox\realpicturebox\obj\Debug\net8.0-windows\realpicturebox.AssemblyInfoInputs.cache
+C:\C#\realpicturebox\realpicturebox\obj\Debug\net8.0-windows\realpicturebox.AssemblyInfo.vb
+C:\C#\realpicturebox\realpicturebox\obj\Debug\net8.0-windows\realpicturebox.vbproj.CoreCompileInputs.cache
+C:\C#\realpicturebox\realpicturebox\bin\Debug\net8.0-windows\realpicturebox.exe
+C:\C#\realpicturebox\realpicturebox\bin\Debug\net8.0-windows\realpicturebox.deps.json
+C:\C#\realpicturebox\realpicturebox\bin\Debug\net8.0-windows\realpicturebox.runtimeconfig.json
+C:\C#\realpicturebox\realpicturebox\bin\Debug\net8.0-windows\realpicturebox.dll
+C:\C#\realpicturebox\realpicturebox\bin\Debug\net8.0-windows\realpicturebox.pdb
+C:\C#\realpicturebox\realpicturebox\obj\Debug\net8.0-windows\realpicturebox.dll
+C:\C#\realpicturebox\realpicturebox\obj\Debug\net8.0-windows\refint\realpicturebox.dll
+C:\C#\realpicturebox\realpicturebox\obj\Debug\net8.0-windows\realpicturebox.pdb
+C:\C#\realpicturebox\realpicturebox\obj\Debug\net8.0-windows\realpicturebox.genruntimeconfig.cache
+C:\C#\realpicturebox\realpicturebox\obj\Debug\net8.0-windows\ref\realpicturebox.dll
+C:\C#\realpicturebox\realpicturebox\obj\Debug\net8.0-windows\realpicturebox.Resources.resources
